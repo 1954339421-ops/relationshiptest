@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": false,
+    "text": "如果朋友很久没有联系我，我通常会主动发消息。",
+    "description": "想象一位你在意但最近联系较少的朋友。"
+  },
+  {
+    "id": 2,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": false,
+    "text": "当我在意一个人，我会直接告诉对方，而不是让对方猜。",
+    "description": "无论是友情、亲情还是爱情。"
+  },
+  {
+    "id": 3,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": false,
+    "text": "我更喜欢和朋友保持稳定的联系频率，而不是偶尔突然出现。",
+    "description": "比如每周至少聊一次天。"
+  },
+  {
+    "id": 4,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": false,
+    "text": "我喜欢保存和重要的人之间的聊天记录。",
+    "description": "有时候会翻回去看以前的对话。"
+  },
+  {
+    "id": 5,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": true,
+    "text": "我通常不会主动发起聚会或邀约，更喜欢等别人来叫我。",
+    "description": "想想你最近三个月的社交活动。"
+  },
+  {
+    "id": 6,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": true,
+    "text": "即使心里不舒服，我也倾向于自己消化，很少说出来。",
+    "description": "比如朋友让你感到失望的时候。"
+  },
+  {
+    "id": 7,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": true,
+    "text": "我不介意和朋友一两个月不联系，关系不会因此变淡。",
+    "description": "你和老朋友之间的相处模式是怎样的？"
+  },
+  {
+    "id": 8,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": true,
+    "text": "比起保留过去的记录，我更愿意把注意力放在当下。",
+    "description": "比如换手机时不太在意迁移旧聊天记录。"
+  },
+  {
+    "id": 9,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": false,
+    "text": "认识新朋友时，我会主动找话题，而不是等对方开口。",
+    "description": "比如在新班级、新公司或社交场合。"
+  },
+  {
+    "id": 10,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": false,
+    "text": "朋友做了让我开心的事，我会很自然地表达感谢和喜欢。",
+    "description": "不吝啬说“谢谢你”或“有你真好”这类话。"
+  },
+  {
+    "id": 11,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": false,
+    "text": "我觉得重要的关系需要花时间持续经营，不能完全顺其自然。",
+    "description": "比如定期关心对方近况。"
+  },
+  {
+    "id": 12,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": false,
+    "text": "我会记住别人随口说过的小事，比如他们喜欢吃什么、生日是哪天。",
+    "description": "朋友有时会惊讶于你记得这些。"
+  },
+  {
+    "id": 13,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": true,
+    "text": "在一段关系中，如果对方不主动，我也不会主动。",
+    "description": "不管是友情还是其他关系。"
+  },
+  {
+    "id": 14,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": true,
+    "text": "我不太习惯在别人面前表露自己的真实情绪。",
+    "description": "即使是和亲近的人在一起。"
+  },
+  {
+    "id": 15,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": false,
+    "text": "如果好朋友突然冷淡下来，我会主动关心对方是不是遇到了什么事。",
+    "description": "而不是默默接受关系的疏远。"
+  },
+  {
+    "id": 16,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": false,
+    "text": "我很喜欢拍照记录和重要的人在一起的时刻。",
+    "description": "包括截图、合影、或者保存电影票根等。"
+  },
+  {
+    "id": 17,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": false,
+    "text": "在社交媒体上看到朋友的动态，我经常会点赞或评论。",
+    "description": "你觉得这是保持连接的一种方式。"
+  },
+  {
+    "id": 18,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": false,
+    "text": "发生矛盾时，我更愿意直接沟通，而不是冷处理。",
+    "description": "即使是有点尴尬的对话。"
+  },
+  {
+    "id": 19,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": true,
+    "text": "比起固定的联系频率，我更享受想念的时候才联系的感觉。",
+    "description": "你觉得自然的联系比刻意的维持更舒服。"
+  },
+  {
+    "id": 20,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": true,
+    "text": "节日或纪念日对我来说不是特别重要，心意不需要特定日子来表达。",
+    "description": "你不会特别在意别人是否记得你的生日。"
+  },
+  {
+    "id": 21,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": true,
+    "text": "和很久没联系的人重新建立联系，我会觉得有点尴尬，不知道怎么开口。",
+    "description": "比如几年没见的老同学。"
+  },
+  {
+    "id": 22,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": true,
+    "text": "我不太会安慰人，即使在意对方也常常不知道该说什么。",
+    "description": "朋友向你倾诉烦恼时的真实反应。"
+  },
+  {
+    "id": 23,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": false,
+    "text": "我对重要的人有一定的联系节奏期待，如果对方忽冷忽热我会感到不安。",
+    "description": "你不喜欢那种捉摸不定的关系状态。"
+  },
+  {
+    "id": 24,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": false,
+    "text": "我会因为想起了某个朋友而翻出以前的照片或聊天记录来看。",
+    "description": "你有过突然怀念一个人的时刻。"
+  }
+]

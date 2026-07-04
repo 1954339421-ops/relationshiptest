@@ -1,0 +1,210 @@
+[
+  {
+    "id": "gardener",
+    "name": { "zh": "园丁", "en": "The Gardener" },
+    "tagline": "With time and patience, you nurture every important relationship.",
+    "prototype": [5, 2, 5, 3],
+    "emoji": "🌿",
+    "color": "#8B9D7C",
+    "description": "Gardeners believe relationships need long-term, intentional care. You don't chase intense moments — instead, you find joy in steady, unhurried companionship. You are stable, reliable, and responsible — the person friends describe as 'always there.' You may not be the most verbally expressive, but you prove your care through consistent action. For you, real relationships don't bloom overnight — they grow through daily tending.",
+    "strengths": [
+      "Stable and reliable — you follow through on what you promise",
+      "Extraordinary patience and tolerance for the people who matter",
+      "Skilled at maintaining relationships over the long haul, not easily swayed by small issues",
+      "You make people feel safe — friends turn to you first when things get hard"
+    ],
+    "blindSpots": [
+      "Can sometimes be taken for granted because you're so consistently present",
+      "Not great at expressing your own needs — you may silently carry a lot",
+      "When others don't match your investment, you feel drained but may not say so",
+      "May over-tolerate unhealthy dynamics because you don't want to abandon your sense of responsibility"
+    ],
+    "compatibleWith": ["moon-collector", "postcard", "wind-chime"],
+    "conflictWith": ["kite", "season-walker"],
+    "relationshipAdvice": "Your steadiness is a precious gift in many people's lives. But remember — not every relationship deserves your full devotion. Learn to discern who's worth your patience and which connections are simply draining you. Every now and then, let yourself be the one who's taken care of.",
+    "growthAdvice": "Try occasionally stepping back from the role of 'maintainer' and allowing relationships to breathe naturally. You don't have to be strong all the time — telling friends what you genuinely need isn't a burden, it's a deeper form of trust.",
+    "healingQuote": "You don't need to be everyone's sun. You're already a steady, deeply rooted tree."
+  },
+  {
+    "id": "moon-collector",
+    "name": { "zh": "月光收藏家", "en": "Moon Collector" },
+    "tagline": "Folding every tender moment carefully, tucking it into the moonlit treasure box of your heart.",
+    "prototype": [3, 2, 4, 5],
+    "emoji": "🌙",
+    "color": "#B8A9D4",
+    "description": "Moon Collectors are the romantics of the relationship world. You treasure memories, anniversaries, and those small, warm moments. You remember offhand remarks from friends, save chat screenshots from years ago, and feel happiness on an ordinary night just from thinking of someone. For you, the most precious thing in relationships isn't contact frequency — it's those carefully collected moments that, like moonlight, illuminate your quieter times.",
+    "strengths": [
+      "Emotionally attuned — you sense subtle shifts in relationships and others' feelings",
+      "Gifted at creating rituals and making ordinary days feel special",
+      "Strong ability to preserve and revisit beautiful memories",
+      "Deeply devoted — once someone has your heart, they stay there"
+    ],
+    "blindSpots": [
+      "Sometimes lives in the glow of past memories, making it hard to accept that a relationship has changed",
+      "Your expectations around anniversaries and rituals can unintentionally pressure others",
+      "Prone to romanticizing a relationship through its memories, overlooking real present-day issues",
+      "When others don't treasure memories the way you do, it can feel deeply wounding"
+    ],
+    "compatibleWith": ["gardener", "archivist", "weaver"],
+    "conflictWith": ["kite", "wind-chime"],
+    "relationshipAdvice": "Your deep feeling is one of your most beautiful qualities — the moments you've collected are real and meaningful. But remember: memories are a warm candle, not a cage. Allow new stories to unfold. Allow some relationships to continue existing in a different form.",
+    "growthAdvice": "Try redirecting some of your attention from the past to the present. Taking photos is beautiful, but putting the phone down and fully immersing yourself in a moment is its own form of collecting. Also, occasionally ask others what kind of remembering and being loved they actually need.",
+    "healingQuote": "Those moonlit fragments you've been collecting — they were really pieces of the tenderness that was already inside you all along."
+  },
+  {
+    "id": "kite",
+    "name": { "zh": "风筝", "en": "The Kite" },
+    "tagline": "Real connection needs no rope — wherever the wind goes, the heart follows.",
+    "prototype": [2, 2, 1, 1],
+    "emoji": "🪁",
+    "color": "#7CB4C4",
+    "description": "Kites believe distance can't weaken real relationships. You're free, independent, and not clingy — you give the people around you plenty of trust and space. You don't think daily contact equals closeness, nor do you see having few friends as a problem. For you, the essence of connection is mutual trust and respect, not frequent check-ins or attachment. You can go long stretches without contacting someone, yet when you meet again it feels like you only parted yesterday.",
+    "strengths": [
+      "Gives others tremendous freedom and trust — no controlling or clinging",
+      "Highly independent — your emotional wellbeing isn't entirely dependent on any one relationship",
+      "Honest and straightforward — you don't play games or expect others to",
+      "Respects everyone's boundaries and rhythm — you're an incredibly comfortable person to be around"
+    ],
+    "blindSpots": [
+      "Sometimes too laid-back — you may miss opportunities to nurture relationships that need active care",
+      "Others may mistake your independence for not caring",
+      "Can seem avoidant when relationships call for deeper emotional exchange",
+      "When someone you truly care about leaves, you may not try to stop them — but it hurts more than you show"
+    ],
+    "compatibleWith": ["postcard", "season-walker", "gardener"],
+    "conflictWith": ["weaver", "archivist"],
+    "relationshipAdvice": "Your easygoing nature and trust are hugely appealing — being with you means never walking on eggshells. But sometimes, saying 'I care about you' out loud won't make you seem clingy — it'll make someone feel truly valued. Freedom and connection aren't opposites.",
+    "growthAdvice": "Try letting down your 'I'm fine' guard with people who genuinely matter. Let them see that you care. Not all emotional expression is a tether — some of it is a gentle wind that helps you, the kite, fly higher, not farther away.",
+    "healingQuote": "You fly so freely because you carry the wind in your heart. Landing once in a while won't cost you the sky."
+  },
+  {
+    "id": "wind-chime",
+    "name": { "zh": "风铃", "en": "Wind Chime" },
+    "tagline": "The wind blows and you ring — in the back and forth of connection, there's nothing but clear, bright joy.",
+    "prototype": [4, 5, 2, 2],
+    "emoji": "🎐",
+    "color": "#E8A87C",
+    "description": "Wind Chimes are the sunshine and energy source in any relationship. You're warm, open, and expressive — meeting new people is a joy, not a burden. You dislike beating around the bush: if you like something, you say it; if you miss someone, you tell them. You move easily among different personalities, like a refreshing breeze that brings lightness wherever you go. For you, relationships should be joyful, not heavy.",
+    "strengths": [
+      "Genuinely direct in expressing yourself — no one has to guess what you're thinking",
+      "Abundant social energy — you can effortlessly connect with very different people",
+      "Optimistic and positive — you bring a light, uplifting atmosphere to relationships",
+      "Open-hearted — you don't hold grudges or dwell on small things"
+    ],
+    "blindSpots": [
+      "Your directness can sometimes unintentionally hurt more sensitive souls",
+      "Thrives in fast-paced social connection but may struggle to go deep in slower, quieter relationships",
+      "May occasionally overlook the feelings of friends who aren't as comfortable expressing themselves",
+      "When the buzz fades, you can sometimes feel a loneliness that's hard to explain"
+    ],
+    "compatibleWith": ["gardener", "weaver", "postcard"],
+    "conflictWith": ["moon-collector", "archivist"],
+    "relationshipAdvice": "Your sincerity and warmth are things this world genuinely needs — so many people spend their time guessing and waiting in relationships, while you choose to walk right up. But remember, not everyone is comfortable with that kind of directness. Some people's care is quiet, and that doesn't mean they don't care.",
+    "growthAdvice": "Try slowing down in certain relationships. Not every connection needs to be radiant — some deep feelings can only be heard in stillness. Also, alongside expressing yourself, make space to ask others how they're feeling.",
+    "healingQuote": "Your chiming has already made the world feel less lonely for so many people — including ones you might not even realize."
+  },
+  {
+    "id": "postcard",
+    "name": { "zh": "明信片", "en": "Postcard" },
+    "tagline": "One postcard sent on a whim means more than a thousand daily hellos.",
+    "prototype": [2, 3, 2, 2],
+    "emoji": "💌",
+    "color": "#D4A0A0",
+    "description": "Postcards are the gentle presence in any relationship. You don't show up every day, but at some unexpected moment, you send a photo, a link, a note that says 'saw this and thought of you.' You dislike being intrusive, yet you have a lightness of touch that makes people feel remembered. You're the kind of friend who 'doesn't need to be in constant contact but is always there.' Your gentleness doesn't shout, but it endures.",
+    "strengths": [
+      "Warm and considerate — you care for others in ways that feel just right, never overstepping",
+      "Gifted at communicating care through small gestures of sharing",
+      "No pressure — you're an incredibly comfortable presence",
+      "You have a unique eye for beauty and the poetry of everyday life"
+    ],
+    "blindSpots": [
+      "Sometimes so committed to 'not intruding' that others may mistake it for not caring",
+      "In relationships that need direct communication, your gentle indirectness can be misunderstood",
+      "Not used to voicing your own needs — may end up in a passive position",
+      "When deep intervention or conflict resolution is needed, you may choose to step back"
+    ],
+    "compatibleWith": ["gardener", "kite", "wind-chime"],
+    "conflictWith": ["weaver", "archivist"],
+    "relationshipAdvice": "Your gentleness is like a handwritten note on a postcard — in this fast world, it's extraordinarily precious. But trust this: 'intruding' once in a while doesn't make you a burden. The people who care about you are actually happy to be interrupted by you.",
+    "growthAdvice": "Try occasionally upgrading your 'postcard' to a 'phone call' or a 'meetup.' A small upgrade can lead to deeper connection. You have the ability to express warmth — it doesn't need to stay tucked inside light gestures. The right people will catch everything you send their way.",
+    "healingQuote": "Every postcard you've sent — someone, upon receiving it, felt tenderly remembered by the world in that moment."
+  },
+  {
+    "id": "season-walker",
+    "name": { "zh": "四季旅人", "en": "Season Walker" },
+    "tagline": "Life shifts like the four seasons — every phase has its fellow travelers worth cherishing.",
+    "prototype": [3, 3, 1, 2],
+    "emoji": "🍂",
+    "color": "#C4A882",
+    "description": "Season Walkers have a deep acceptance about relationships. You believe everyone enters your life for a reason, and that beginnings and endings in relationships are as natural as the changing seasons. You don't cling to permanence — you cherish the present. When a relationship reaches its natural end, you can say goodbye with grace and keep moving forward with gratitude. You're not indifferent — you've simply understood that change is part of life itself.",
+    "strengths": [
+      "Deeply accepting of relationship changes — you don't force or cling",
+      "Treasures the present moment, grateful for every experience",
+      "Emotionally mature and stable — not easily thrown off by relationship turbulence",
+      "Understands and respects each person's unique life rhythm and choices"
+    ],
+    "blindSpots": [
+      "Sometimes so accepting of change that you let go when you should have fought to stay",
+      "Can be misunderstood as 'not caring enough' or 'too quick to move on'",
+      "May seem hesitant when faced with relationships that require lasting commitment",
+      "Sometimes growth also means giving someone a reason to stay"
+    ],
+    "compatibleWith": ["kite", "postcard", "wind-chime"],
+    "conflictWith": ["gardener", "moon-collector"],
+    "relationshipAdvice": "Your understanding of life is profound — the ability to accept change is remarkable. But not all goodbyes are natural. Some relationships are worth an extra 'please stay.' Sometimes, choosing not to let go isn't weakness — it's a braver form of caring.",
+    "growthAdvice": "Try shifting from 'traveler' to 'settler' in certain relationships. Growth doesn't always mean moving on — sometimes, choosing to stay and face all the seasons alongside one person is a deeper kind of growth.",
+    "healingQuote": "You've walked through many seasons. But there will be one season that makes you want to stop — not just pass through."
+  },
+  {
+    "id": "weaver",
+    "name": { "zh": "编织者", "en": "The Weaver" },
+    "tagline": "Connecting people together is your most natural gift.",
+    "prototype": [5, 4, 4, 2],
+    "emoji": "🕸️",
+    "color": "#F0A868",
+    "description": "Weavers are the natural hubs of any social circle. You delight in connecting different people — organizing gatherings, starting group chats, introducing friends to each other — these aren't chores to you, they're joys. You have a sharp intuition for sensing the possibilities between people. You're the one who keeps the circle warm, the crucial thread in many people's social lives. Your presence turns scattered individuals into a warm community.",
+    "strengths": [
+      "A natural organizer and connector — gifted at building social bridges",
+      "Easily senses common ground and connection potential between different people",
+      "Creates warm, welcoming social spaces where people feel they belong",
+      "Enthusiastic, inclusive, and welcoming to newcomers — no one feels left out"
+    ],
+    "blindSpots": [
+      "Sometimes so focused on connecting others that you neglect your own deep one-on-one bonds",
+      "Expends enormous energy socially — may feel unexpectedly empty when alone",
+      "May occasionally insert yourself into others' relationships in ways that add unintended complexity",
+      "When your social efforts aren't matched, you can feel exhausted and unappreciated"
+    ],
+    "compatibleWith": ["wind-chime", "moon-collector", "gardener"],
+    "conflictWith": ["kite", "postcard"],
+    "relationshipAdvice": "Your gift for weaving people together is precious — in an increasingly lonely age, you're the one who makes people feel less alone. But don't forget: you're a thread in this web too, worthy of being connected to and cared for, not just the hands that hold it all together.",
+    "growthAdvice": "Try spending some time alone, savoring moments of connecting with no one but yourself. Your worth isn't only in connecting others — your presence alone is worthy of love. Also, amidst the crowd, tend to your own deepest emotional needs.",
+    "healingQuote": "With gentle threads you weave people together. And you yourself are the most beautiful strand in the entire web."
+  },
+  {
+    "id": "archivist",
+    "name": { "zh": "档案馆馆长", "en": "The Archivist" },
+    "tagline": "Every relationship is a book — you bind it with care and keep it safely on the shelf.",
+    "prototype": [2, 2, 5, 5],
+    "emoji": "📚",
+    "color": "#8B7E74",
+    "description": "Archivists are the record-keepers and guardians of relationships. You may not be the loudest expresser or the most proactive initiator — but you have a profound sense of ceremony around relationships. You remember everyone's stories, organize photos, preserve letters and gifts. For you, relationships aren't flowing water — they're books worth returning to again and again. You express care through recording, and fight forgetting through preservation.",
+    "strengths": [
+      "Deep, quiet loyalty toward the relationships you cherish",
+      "Gifted at preserving and organizing relationship traces — giving memories a proper home",
+      "Respects the uniqueness of every relationship — you'd never treat anyone carelessly",
+      "Brings stability and continuity to relationships — you're someone people deeply trust"
+    ],
+    "blindSpots": [
+      "Your solemnity can sometimes pressure others — not every connection needs to be 'archived'",
+      "When relationships change or end, you may struggle to leave the carefully-built 'archive' behind",
+      "The drive to record can sometimes replace real interaction — taking a photo isn't the same as experiencing the moment",
+      "Not naturally comfortable with casual, relaxed ways of being together"
+    ],
+    "compatibleWith": ["moon-collector", "gardener", "postcard"],
+    "conflictWith": ["kite", "wind-chime"],
+    "relationshipAdvice": "The way you treat relationships with reverence is deeply moving in a world that grows more casual by the day. But remember — the best archive isn't just for preserving the past; it also has room for new chapters. Letting go of some old files isn't forgetting — it's making space for new stories to arrive.",
+    "growthAdvice": "Put down the camera sometimes. Put down the notebook. Immerse yourself purely in a moment. Not everything beautiful needs to be recorded — some of the best moments only happen once, then turn into a quiet, indescribable nourishment that stays with you.",
+    "healingQuote": "The stories you've guarded with such care are already proof enough of what a deeply feeling person you are. You don't need to worry about being forgotten."
+  }
+]

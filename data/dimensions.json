@@ -1,0 +1,38 @@
+[
+  {
+    "id": "initiative",
+    "name": { "zh": "主动性", "en": "Initiative" },
+    "shortName": "主动性",
+    "description": "你在关系中更倾向于等待被联系，还是主动经营与他人的连接？",
+    "lowLabel": "等待别人",
+    "highLabel": "主动经营",
+    "icon": "🌱"
+  },
+  {
+    "id": "expression",
+    "name": { "zh": "表达方式", "en": "Expression" },
+    "shortName": "表达方式",
+    "description": "你倾向于把感受藏在心里，还是直接坦诚地表达出来？",
+    "lowLabel": "内敛含蓄",
+    "highLabel": "直接表达",
+    "icon": "💬"
+  },
+  {
+    "id": "rhythm",
+    "name": { "zh": "关系节奏", "en": "Rhythm" },
+    "shortName": "关系节奏",
+    "description": "你更喜欢随缘自由的联系，还是稳定持续的陪伴节奏？",
+    "lowLabel": "随缘自由",
+    "highLabel": "稳定持续",
+    "icon": "🕊️"
+  },
+  {
+    "id": "memory",
+    "name": { "zh": "回忆收藏", "en": "Memory" },
+    "shortName": "回忆收藏",
+    "description": "你倾向于让回忆自然流逝，还是喜欢记录与收藏关系中的点滴？",
+    "lowLabel": "顺其自然",
+    "highLabel": "记录收藏",
+    "icon": "📔"
+  }
+]

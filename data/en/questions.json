@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": false,
+    "text": "If a friend hasn't contacted me in a while, I usually reach out first.",
+    "description": "Think of someone you care about but haven't spoken to recently."
+  },
+  {
+    "id": 2,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": false,
+    "text": "When I care about someone, I tell them directly rather than hoping they figure it out.",
+    "description": "Whether it's friendship, family, or love."
+  },
+  {
+    "id": 3,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": false,
+    "text": "I prefer maintaining a steady contact rhythm with friends rather than popping up randomly.",
+    "description": "Like chatting at least once a week."
+  },
+  {
+    "id": 4,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": false,
+    "text": "I like saving chat histories with important people in my life.",
+    "description": "Sometimes I look back at old conversations."
+  },
+  {
+    "id": 5,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": true,
+    "text": "I usually don't initiate gatherings or meetups — I prefer waiting for others to invite me.",
+    "description": "Think about your social life in the past three months."
+  },
+  {
+    "id": 6,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": true,
+    "text": "Even when something bothers me, I tend to process it alone rather than speaking up.",
+    "description": "For example, when a friend disappoints you."
+  },
+  {
+    "id": 7,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": true,
+    "text": "I don't mind going a month or two without contacting a friend — real bonds don't fade that easily.",
+    "description": "What's your dynamic with old friends like?"
+  },
+  {
+    "id": 8,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": true,
+    "text": "I'd rather focus on the present than hold onto records of the past.",
+    "description": "Like not worrying about transferring old chat history when switching phones."
+  },
+  {
+    "id": 9,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": false,
+    "text": "When meeting new people, I actively start conversations rather than waiting for them to speak.",
+    "description": "Like in a new class, workplace, or social gathering."
+  },
+  {
+    "id": 10,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": false,
+    "text": "When a friend does something that makes me happy, I naturally express gratitude and appreciation.",
+    "description": "I don't hold back from saying 'thank you' or 'I'm glad you're in my life.'"
+  },
+  {
+    "id": 11,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": false,
+    "text": "I believe important relationships need ongoing effort — you can't just leave them to chance.",
+    "description": "Like regularly checking in on how someone is doing."
+  },
+  {
+    "id": 12,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": false,
+    "text": "I remember small things people mention in passing — what they like to eat, their birthday.",
+    "description": "Friends are sometimes surprised by how much you remember."
+  },
+  {
+    "id": 13,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": true,
+    "text": "In a relationship, if the other person doesn't make an effort, I won't either.",
+    "description": "Whether it's friendship or something more."
+  },
+  {
+    "id": 14,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": true,
+    "text": "I'm not very comfortable showing my true emotions in front of others.",
+    "description": "Even with people close to me."
+  },
+  {
+    "id": 15,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": false,
+    "text": "If a close friend suddenly goes quiet, I'll proactively check in to see if something's wrong.",
+    "description": "Rather than silently accepting the distance."
+  },
+  {
+    "id": 16,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": false,
+    "text": "I love taking photos to capture moments with important people in my life.",
+    "description": "Including screenshots, group photos, or saving movie tickets."
+  },
+  {
+    "id": 17,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": false,
+    "text": "When I see friends' posts on social media, I often like or comment.",
+    "description": "You see this as one way of staying connected."
+  },
+  {
+    "id": 18,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": false,
+    "text": "When conflicts arise, I'd rather address them directly than give the silent treatment.",
+    "description": "Even when the conversation might be awkward."
+  },
+  {
+    "id": 19,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": true,
+    "text": "Rather than a fixed contact schedule, I enjoy the feeling of reaching out only when I truly miss someone.",
+    "description": "You find spontaneous connection more comfortable than scheduled maintenance."
+  },
+  {
+    "id": 20,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": true,
+    "text": "Holidays and anniversaries aren't that important to me — genuine feelings don't need specific dates.",
+    "description": "You don't particularly mind if someone forgets your birthday."
+  },
+  {
+    "id": 21,
+    "dimension": "initiative",
+    "weight": 1,
+    "reverse": true,
+    "text": "Reconnecting with someone I haven't spoken to in years feels awkward — I don't know how to start.",
+    "description": "Like an old classmate you haven't seen in years."
+  },
+  {
+    "id": 22,
+    "dimension": "expression",
+    "weight": 1,
+    "reverse": true,
+    "text": "I'm not great at comforting people — even when I care, I often don't know what to say.",
+    "description": "Your honest reaction when a friend comes to you with a problem."
+  },
+  {
+    "id": 23,
+    "dimension": "rhythm",
+    "weight": 1,
+    "reverse": false,
+    "text": "I have certain expectations for how often I connect with important people — hot-and-cold behavior makes me anxious.",
+    "description": "You don't enjoy the feeling of unpredictable relationship dynamics."
+  },
+  {
+    "id": 24,
+    "dimension": "memory",
+    "weight": 1,
+    "reverse": false,
+    "text": "Sometimes I think of a friend and end up scrolling through old photos or chat logs.",
+    "description": "You've had moments of suddenly missing someone."
+  }
+]

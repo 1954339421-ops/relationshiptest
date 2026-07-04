@@ -1,0 +1,38 @@
+[
+  {
+    "id": "initiative",
+    "name": { "zh": "主动性", "en": "Initiative" },
+    "shortName": "Initiative",
+    "description": "Do you tend to wait for others to reach out, or do you actively nurture your connections?",
+    "lowLabel": "Wait for others",
+    "highLabel": "Take initiative",
+    "icon": "🌱"
+  },
+  {
+    "id": "expression",
+    "name": { "zh": "表达方式", "en": "Expression" },
+    "shortName": "Expression",
+    "description": "Do you keep your feelings to yourself, or express them openly and directly?",
+    "lowLabel": "Reserved",
+    "highLabel": "Direct & open",
+    "icon": "💬"
+  },
+  {
+    "id": "rhythm",
+    "name": { "zh": "关系节奏", "en": "Rhythm" },
+    "shortName": "Rhythm",
+    "description": "Do you prefer free-flowing, spontaneous connections or steady, consistent contact?",
+    "lowLabel": "Go with the flow",
+    "highLabel": "Steady & consistent",
+    "icon": "🕊️"
+  },
+  {
+    "id": "memory",
+    "name": { "zh": "回忆收藏", "en": "Memory" },
+    "shortName": "Memory",
+    "description": "Do you let memories drift naturally, or do you love recording and collecting relationship moments?",
+    "lowLabel": "Let it be",
+    "highLabel": "Cherish & record",
+    "icon": "📔"
+  }
+]
